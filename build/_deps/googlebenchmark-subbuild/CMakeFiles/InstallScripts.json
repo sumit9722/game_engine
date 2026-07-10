@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

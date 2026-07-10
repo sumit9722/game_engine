@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread -Wl,--dependency-file=CMakeFiles/Engine_Benchmark.dir/link.d CMakeFiles/Engine_Benchmark.dir/benchmark.cpp.o -o Engine_Benchmark  _deps/googlebenchmark-build/src/libbenchmark.a -lrt

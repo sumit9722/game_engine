@@ -1,0 +1,2304 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/bin/"
+    searched_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/uname"
+      - "/home/chilsu/.cabal/bin/uname"
+      - "/home/chilsu/.ghcup/bin/uname"
+      - "/home/chilsu/.opencode/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 7.0.10-arch1-1 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    searched_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gmake"
+      - "/home/chilsu/.cabal/bin/gmake"
+      - "/home/chilsu/.ghcup/bin/gmake"
+      - "/home/chilsu/.opencode/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/usr/lib/jvm/default/bin/gmake"
+      - "/usr/bin/site_perl/gmake"
+      - "/usr/bin/vendor_perl/gmake"
+      - "/usr/bin/core_perl/gmake"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/make"
+      - "/home/chilsu/.cabal/bin/make"
+      - "/home/chilsu/.ghcup/bin/make"
+      - "/home/chilsu/.opencode/bin/make"
+      - "/usr/local/sbin/make"
+      - "/usr/local/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "CC"
+      - "g++"
+      - "aCC"
+      - "cl"
+      - "bcc"
+      - "xlC"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    searched_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/c++"
+      - "/home/chilsu/.cabal/bin/c++"
+      - "/home/chilsu/.ghcup/bin/c++"
+      - "/home/chilsu/.opencode/bin/c++"
+      - "/usr/local/sbin/c++"
+      - "/usr/local/bin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/chilsu/Documents/GameEngine/build/CMakeFiles/4.4.0/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/dlltool"
+      - "/home/chilsu/.cabal/bin/dlltool"
+      - "/home/chilsu/.ghcup/bin/dlltool"
+      - "/home/chilsu/.opencode/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/lib/jvm/default/bin/dlltool"
+      - "/usr/bin/site_perl/dlltool"
+      - "/usr/bin/vendor_perl/dlltool"
+      - "/usr/bin/core_perl/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/tapi"
+      - "/home/chilsu/.cabal/bin/tapi"
+      - "/home/chilsu/.ghcup/bin/tapi"
+      - "/home/chilsu/.opencode/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/lib/jvm/default/bin/tapi"
+      - "/usr/bin/site_perl/tapi"
+      - "/usr/bin/vendor_perl/tapi"
+      - "/usr/bin/core_perl/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.1"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-16.1"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gcc-ar-16.1"
+      - "/home/chilsu/.cabal/bin/gcc-ar-16.1"
+      - "/home/chilsu/.ghcup/bin/gcc-ar-16.1"
+      - "/home/chilsu/.opencode/bin/gcc-ar-16.1"
+      - "/usr/local/sbin/gcc-ar-16.1"
+      - "/usr/local/bin/gcc-ar-16.1"
+      - "/usr/lib/jvm/default/bin/gcc-ar-16.1"
+      - "/usr/bin/site_perl/gcc-ar-16.1"
+      - "/usr/bin/vendor_perl/gcc-ar-16.1"
+      - "/usr/bin/core_perl/gcc-ar-16.1"
+      - "/usr/bin/gcc-ar-16"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gcc-ar-16"
+      - "/home/chilsu/.cabal/bin/gcc-ar-16"
+      - "/home/chilsu/.ghcup/bin/gcc-ar-16"
+      - "/home/chilsu/.opencode/bin/gcc-ar-16"
+      - "/usr/local/sbin/gcc-ar-16"
+      - "/usr/local/bin/gcc-ar-16"
+      - "/usr/lib/jvm/default/bin/gcc-ar-16"
+      - "/usr/bin/site_perl/gcc-ar-16"
+      - "/usr/bin/vendor_perl/gcc-ar-16"
+      - "/usr/bin/core_perl/gcc-ar-16"
+      - "/usr/bin/gcc-ar16"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gcc-ar16"
+      - "/home/chilsu/.cabal/bin/gcc-ar16"
+      - "/home/chilsu/.ghcup/bin/gcc-ar16"
+      - "/home/chilsu/.opencode/bin/gcc-ar16"
+      - "/usr/local/sbin/gcc-ar16"
+      - "/usr/local/bin/gcc-ar16"
+      - "/usr/lib/jvm/default/bin/gcc-ar16"
+      - "/usr/bin/site_perl/gcc-ar16"
+      - "/usr/bin/vendor_perl/gcc-ar16"
+      - "/usr/bin/core_perl/gcc-ar16"
+    found: "/usr/bin/gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.1"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-16.1"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gcc-ranlib-16.1"
+      - "/home/chilsu/.cabal/bin/gcc-ranlib-16.1"
+      - "/home/chilsu/.ghcup/bin/gcc-ranlib-16.1"
+      - "/home/chilsu/.opencode/bin/gcc-ranlib-16.1"
+      - "/usr/local/sbin/gcc-ranlib-16.1"
+      - "/usr/local/bin/gcc-ranlib-16.1"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib-16.1"
+      - "/usr/bin/site_perl/gcc-ranlib-16.1"
+      - "/usr/bin/vendor_perl/gcc-ranlib-16.1"
+      - "/usr/bin/core_perl/gcc-ranlib-16.1"
+      - "/usr/bin/gcc-ranlib-16"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gcc-ranlib-16"
+      - "/home/chilsu/.cabal/bin/gcc-ranlib-16"
+      - "/home/chilsu/.ghcup/bin/gcc-ranlib-16"
+      - "/home/chilsu/.opencode/bin/gcc-ranlib-16"
+      - "/usr/local/sbin/gcc-ranlib-16"
+      - "/usr/local/bin/gcc-ranlib-16"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib-16"
+      - "/usr/bin/site_perl/gcc-ranlib-16"
+      - "/usr/bin/vendor_perl/gcc-ranlib-16"
+      - "/usr/bin/core_perl/gcc-ranlib-16"
+      - "/usr/bin/gcc-ranlib16"
+      - "/home/chilsu/.gemini/antigravity-ide/bin/gcc-ranlib16"
+      - "/home/chilsu/.cabal/bin/gcc-ranlib16"
+      - "/home/chilsu/.ghcup/bin/gcc-ranlib16"
+      - "/home/chilsu/.opencode/bin/gcc-ranlib16"
+      - "/usr/local/sbin/gcc-ranlib16"
+      - "/usr/local/bin/gcc-ranlib16"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib16"
+      - "/usr/bin/site_perl/gcc-ranlib16"
+      - "/usr/bin/vendor_perl/gcc-ranlib16"
+      - "/usr/bin/core_perl/gcc-ranlib16"
+    found: "/usr/bin/gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3c5c1/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_3c5c1.dir/build.make CMakeFiles/cmTC_3c5c1.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC'
+        Building CXX object CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.1.1 20260625 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3c5c1.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_3c5c1.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccwso5Vj.s
+        GNU C++20 (GCC) version 16.1.1 20260625 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 16.1.1 20260625, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/x86_64-pc-linux-gnu
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/backward
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/include
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: eebb5417e63e71e95a0ed6f18f204264
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3c5c1.dir/'
+         as -v --64 -o CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccwso5Vj.s
+        GNU assembler version 2.46.1 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46.1
+        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_3c5c1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c5c1.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.1.1 20260625 (GCC) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3c5c1' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3c5c1.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjIraiC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_3c5c1 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        collect2 version 16.1.1 20260625
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjIraiC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_3c5c1 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        GNU ld (GNU Binutils) 2.46.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3c5c1' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3c5c1.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_3c5c1
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16]
+          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/x86_64-pc-linux-gnu]
+          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/backward]
+          add: [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16] ==> [/usr/include/c++/16]
+        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/x86_64-pc-linux-gnu] ==> [/usr/include/c++/16/x86_64-pc-linux-gnu]
+        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/backward] ==> [/usr/include/c++/16/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/16;/usr/include/c++/16/x86_64-pc-linux-gnu;/usr/include/c++/16/backward;/usr/lib/gcc/x86_64-pc-linux-gnu/16/include;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3c5c1/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_3c5c1.dir/build.make CMakeFiles/cmTC_3c5c1.dir/build]
+        ignore line: [make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-6Yh6ZC']
+        ignore line: [Building CXX object CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.1.1 20260625 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3c5c1.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_3c5c1.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccwso5Vj.s]
+        ignore line: [GNU C++20 (GCC) version 16.1.1 20260625 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 16.1.1 20260625  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16]
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/x86_64-pc-linux-gnu]
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: eebb5417e63e71e95a0ed6f18f204264]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3c5c1.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccwso5Vj.s]
+        ignore line: [GNU assembler version 2.46.1 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46.1]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_3c5c1]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c5c1.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-gcc-major-version-only --with-linker-hash-style=gnu --with-system-zlib --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-fixincludes --disable-libssp --disable-libstdcxx-pch --disable-werror]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.1.1 20260625 (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3c5c1' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3c5c1.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjIraiC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_3c5c1 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccjIraiC.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_3c5c1] ==> ignore
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16]
+          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..] ==> dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        ignore line: [collect2 version 16.1.1 20260625]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjIraiC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_3c5c1 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjIraiC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_3c5c1 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjIraiC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_3c5c1 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_3c5c1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld -m;elf
+        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> [/usr/lib/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16] ==> [/usr/lib/gcc/x86_64-pc-linux-gnu/16]
+        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;atomic_asneeded;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/Scrt1.o;/usr/lib/crti.o;/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o;/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o;/usr/lib/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-pc-linux-gnu/16;/usr/lib;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils) 2.46.1
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindGit.cmake:111 (find_program)"
+      - "/usr/share/cmake/Modules/FetchContent.cmake:1889 (find_package)"
+      - "/usr/share/cmake/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "/usr/share/cmake/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "/usr/share/cmake/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "/usr/share/cmake/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "CMakeLists.txt:23 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/git"
+      - "/home/chilsu/.cabal/bin/git"
+      - "/home/chilsu/.ghcup/bin/git"
+      - "/home/chilsu/.opencode/bin/git"
+      - "/usr/local/sbin/git"
+      - "/usr/local/bin/git"
+    found: "/usr/bin/git"
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:80 (find_program)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:90 (should_enable_assembly_tests)"
+    mode: "program"
+    variable: "LLVM_FILECHECK_EXE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "FileCheck"
+    candidate_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/"
+      - "/home/chilsu/.cabal/bin/"
+      - "/home/chilsu/.ghcup/bin/"
+      - "/home/chilsu/.opencode/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/chilsu/.gemini/antigravity-ide/bin/FileCheck"
+      - "/home/chilsu/.cabal/bin/FileCheck"
+      - "/home/chilsu/.ghcup/bin/FileCheck"
+      - "/home/chilsu/.opencode/bin/FileCheck"
+      - "/usr/local/sbin/FileCheck"
+      - "/usr/local/bin/FileCheck"
+      - "/usr/bin/FileCheck"
+      - "/usr/lib/jvm/default/bin/FileCheck"
+      - "/usr/bin/site_perl/FileCheck"
+      - "/usr/bin/vendor_perl/FileCheck"
+      - "/usr/bin/core_perl/FileCheck"
+      - "/usr/local/bin/FileCheck"
+      - "/usr/local/sbin/FileCheck"
+      - "/usr/local/FileCheck"
+      - "/usr/bin/FileCheck"
+      - "/usr/sbin/FileCheck"
+      - "/usr/FileCheck"
+      - "/bin/FileCheck"
+      - "/sbin/FileCheck"
+      - "/usr/X11R6/bin/FileCheck"
+      - "/usr/X11R6/sbin/FileCheck"
+      - "/usr/X11R6/FileCheck"
+      - "/usr/pkg/bin/FileCheck"
+      - "/usr/pkg/sbin/FileCheck"
+      - "/usr/pkg/FileCheck"
+      - "/opt/bin/FileCheck"
+      - "/opt/sbin/FileCheck"
+      - "/opt/FileCheck"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/chilsu/.gemini/antigravity-ide/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.opencode/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/home/chilsu/.cabal/bin"
+        - "/home/chilsu/.ghcup/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:125 (check_library_exists)"
+    checks:
+      - "Looking for shm_open in rt"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hjejDG"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hjejDG"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_LIB_RT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hjejDG'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_cd5a0/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_cd5a0.dir/build.make CMakeFiles/cmTC_cd5a0.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hjejDG'
+        Building CXX object CMakeFiles/cmTC_cd5a0.dir/CheckFunctionExists.cxx.o
+        /usr/bin/c++   -Wall -Wextra -Werror -O3 -march=native -flto -pthread -DCHECK_FUNCTION_EXISTS=shm_open -std=gnu++20 -o CMakeFiles/cmTC_cd5a0.dir/CheckFunctionExists.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hjejDG/CheckFunctionExists.cxx
+        Linking CXX executable cmTC_cd5a0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd5a0.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread -DCHECK_FUNCTION_EXISTS=shm_open CMakeFiles/cmTC_cd5a0.dir/CheckFunctionExists.cxx.o -o cmTC_cd5a0  -lrt
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hjejDG'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:174 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WALL"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4ncGJn"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4ncGJn"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WALL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4ncGJn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_994a8/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_994a8.dir/build.make CMakeFiles/cmTC_994a8.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4ncGJn'
+        Building CXX object CMakeFiles/cmTC_994a8.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WALL  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall -std=c++11   -Wall -o CMakeFiles/cmTC_994a8.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4ncGJn/src.cxx
+        Linking CXX executable cmTC_994a8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_994a8.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall CMakeFiles/cmTC_994a8.dir/src.cxx.o -o cmTC_994a8
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4ncGJn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:175 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WEXTRA"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-S4atlf"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-S4atlf"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-S4atlf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7e0b9/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_7e0b9.dir/build.make CMakeFiles/cmTC_7e0b9.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-S4atlf'
+        Building CXX object CMakeFiles/cmTC_7e0b9.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WEXTRA  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra -std=c++11   -Wextra -o CMakeFiles/cmTC_7e0b9.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-S4atlf/src.cxx
+        Linking CXX executable cmTC_7e0b9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7e0b9.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra CMakeFiles/cmTC_7e0b9.dir/src.cxx.o -o cmTC_7e0b9
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-S4atlf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:176 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHADOW"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-E2jKeY"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-E2jKeY"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-E2jKeY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ff95c/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_ff95c.dir/build.make CMakeFiles/cmTC_ff95c.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-E2jKeY'
+        Building CXX object CMakeFiles/cmTC_ff95c.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHADOW  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow -std=c++11   -Wshadow -o CMakeFiles/cmTC_ff95c.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-E2jKeY/src.cxx
+        Linking CXX executable cmTC_ff95c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ff95c.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow CMakeFiles/cmTC_ff95c.dir/src.cxx.o -o cmTC_ff95c
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-E2jKeY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:177 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WFLOAT_EQUAL"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-GlLbRH"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-GlLbRH"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WFLOAT_EQUAL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-GlLbRH'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8a2ee/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_8a2ee.dir/build.make CMakeFiles/cmTC_8a2ee.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-GlLbRH'
+        Building CXX object CMakeFiles/cmTC_8a2ee.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WFLOAT_EQUAL  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal -std=c++11   -Wfloat-equal -o CMakeFiles/cmTC_8a2ee.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-GlLbRH/src.cxx
+        Linking CXX executable cmTC_8a2ee
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8a2ee.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal CMakeFiles/cmTC_8a2ee.dir/src.cxx.o -o cmTC_8a2ee
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-GlLbRH'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:178 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WOLD_STYLE_CAST"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4CoMdY"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4CoMdY"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WOLD_STYLE_CAST"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4CoMdY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_30ca8/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_30ca8.dir/build.make CMakeFiles/cmTC_30ca8.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4CoMdY'
+        Building CXX object CMakeFiles/cmTC_30ca8.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WOLD_STYLE_CAST  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast -std=c++11   -Wold-style-cast -o CMakeFiles/cmTC_30ca8.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4CoMdY/src.cxx
+        Linking CXX executable cmTC_30ca8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_30ca8.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast CMakeFiles/cmTC_30ca8.dir/src.cxx.o -o cmTC_30ca8
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-4CoMdY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:180 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WERROR"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hU5ByX"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hU5ByX"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WERROR"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hU5ByX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_86432/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_86432.dir/build.make CMakeFiles/cmTC_86432.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hU5ByX'
+        Building CXX object CMakeFiles/cmTC_86432.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WERROR  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror -std=c++11   -Werror -o CMakeFiles/cmTC_86432.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hU5ByX/src.cxx
+        Linking CXX executable cmTC_86432
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_86432.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror CMakeFiles/cmTC_86432.dir/src.cxx.o -o cmTC_86432
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-hU5ByX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:184 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-lQMmGd"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-lQMmGd"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-lQMmGd'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e1839/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_e1839.dir/build.make CMakeFiles/cmTC_e1839.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-lQMmGd'
+        Building CXX object CMakeFiles/cmTC_e1839.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSUGGEST_OVERRIDE  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override -std=c++11   -Wsuggest-override -o CMakeFiles/cmTC_e1839.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-lQMmGd/src.cxx
+        Linking CXX executable cmTC_e1839
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e1839.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override CMakeFiles/cmTC_e1839.dir/src.cxx.o -o cmTC_e1839
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-lQMmGd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:186 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-oO4zOG"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-oO4zOG"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-oO4zOG'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_61689/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_61689.dir/build.make CMakeFiles/cmTC_61689.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-oO4zOG'
+        Building CXX object CMakeFiles/cmTC_61689.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic -std=c++11   -pedantic -o CMakeFiles/cmTC_61689.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-oO4zOG/src.cxx
+        Linking CXX executable cmTC_61689
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_61689.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic CMakeFiles/cmTC_61689.dir/src.cxx.o -o cmTC_61689
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-oO4zOG'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:187 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-HOxJDg"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-HOxJDg"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-HOxJDg'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9efec/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_9efec.dir/build.make CMakeFiles/cmTC_9efec.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-HOxJDg'
+        Building CXX object CMakeFiles/cmTC_9efec.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC_ERRORS  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors -std=c++11   -pedantic-errors -o CMakeFiles/cmTC_9efec.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-HOxJDg/src.cxx
+        Linking CXX executable cmTC_9efec
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9efec.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors CMakeFiles/cmTC_9efec.dir/src.cxx.o -o cmTC_9efec
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-HOxJDg'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:188 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-fCav0R"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-fCav0R"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-fCav0R'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_39639/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_39639.dir/build.make CMakeFiles/cmTC_39639.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-fCav0R'
+        Building CXX object CMakeFiles/cmTC_39639.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHORTEN_64_TO_32  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32 -std=c++11   -Wshorten-64-to-32 -o CMakeFiles/cmTC_39639.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-fCav0R/src.cxx
+        c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+        c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+        make[1]: *** [CMakeFiles/cmTC_39639.dir/build.make:81: CMakeFiles/cmTC_39639.dir/src.cxx.o] Error 1
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-fCav0R'
+        make: *** [Makefile:134: cmTC_39639/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:189 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-XANWln"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-XANWln"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_FSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-XANWln'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d8382/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_d8382.dir/build.make CMakeFiles/cmTC_d8382.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-XANWln'
+        Building CXX object CMakeFiles/cmTC_d8382.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_FSTRICT_ALIASING  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing -std=c++11   -fstrict-aliasing -o CMakeFiles/cmTC_d8382.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-XANWln/src.cxx
+        Linking CXX executable cmTC_d8382
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d8382.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing CMakeFiles/cmTC_d8382.dir/src.cxx.o -o cmTC_d8382
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-XANWln'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:192 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-O8ijPF"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-O8ijPF"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-O8ijPF'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_2afbb/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_2afbb.dir/build.make CMakeFiles/cmTC_2afbb.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-O8ijPF'
+        Building CXX object CMakeFiles/cmTC_2afbb.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations -std=c++11   -Wno-deprecated-declarations -o CMakeFiles/cmTC_2afbb.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-O8ijPF/src.cxx
+        Linking CXX executable cmTC_2afbb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2afbb.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations CMakeFiles/cmTC_2afbb.dir/src.cxx.o -o cmTC_2afbb
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-O8ijPF'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:202 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-5H81zP"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-5H81zP"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-5H81zP'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7f1a7/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_7f1a7.dir/build.make CMakeFiles/cmTC_7f1a7.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-5H81zP'
+        Building CXX object CMakeFiles/cmTC_7f1a7.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated -std=c++11   -Wno-deprecated -o CMakeFiles/cmTC_7f1a7.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-5H81zP/src.cxx
+        Linking CXX executable cmTC_7f1a7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7f1a7.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated CMakeFiles/cmTC_7f1a7.dir/src.cxx.o -o cmTC_7f1a7
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-5H81zP'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:210 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-t5649E"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-t5649E"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-t5649E'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ac699/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_ac699.dir/build.make CMakeFiles/cmTC_ac699.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-t5649E'
+        Building CXX object CMakeFiles/cmTC_ac699.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSTRICT_ALIASING  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++11   -Wstrict-aliasing -o CMakeFiles/cmTC_ac699.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-t5649E/src.cxx
+        Linking CXX executable cmTC_ac699
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ac699.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing CMakeFiles/cmTC_ac699.dir/src.cxx.o -o cmTC_ac699
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-t5649E'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:215 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WD654"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-iUndIN"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-iUndIN"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WD654"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-iUndIN'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7ade4/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_7ade4.dir/build.make CMakeFiles/cmTC_7ade4.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-iUndIN'
+        Building CXX object CMakeFiles/cmTC_7ade4.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WD654  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -wd654 -std=c++11   -wd654 -o CMakeFiles/cmTC_7ade4.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-iUndIN/src.cxx
+        c++: error: unrecognized command-line option '-wd654'
+        c++: error: unrecognized command-line option '-wd654'
+        make[1]: *** [CMakeFiles/cmTC_7ade4.dir/build.make:81: CMakeFiles/cmTC_7ade4.dir/src.cxx.o] Error 1
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-iUndIN'
+        make: *** [Makefile:134: cmTC_7ade4/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:216 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ffMWpY"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ffMWpY"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WTHREAD_SAFETY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ffMWpY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7b2d3/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_7b2d3.dir/build.make CMakeFiles/cmTC_7b2d3.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ffMWpY'
+        Building CXX object CMakeFiles/cmTC_7b2d3.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WTHREAD_SAFETY  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety -std=c++11   -Wthread-safety -o CMakeFiles/cmTC_7b2d3.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ffMWpY/src.cxx
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        make[1]: *** [CMakeFiles/cmTC_7b2d3.dir/build.make:81: CMakeFiles/cmTC_7b2d3.dir/src.cxx.o] Error 1
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ffMWpY'
+        make: *** [Makefile:134: cmTC_7b2d3/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:267 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_COVERAGE"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-LRsuj4"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-LRsuj4"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_COVERAGE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-LRsuj4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1dea0/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_1dea0.dir/build.make CMakeFiles/cmTC_1dea0.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-LRsuj4'
+        Building CXX object CMakeFiles/cmTC_1dea0.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_COVERAGE  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  --coverage -std=c++11   --coverage -o CMakeFiles/cmTC_1dea0.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-LRsuj4/src.cxx
+        Linking CXX executable cmTC_1dea0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1dea0.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  --coverage CMakeFiles/cmTC_1dea0.dir/src.cxx.o -o cmTC_1dea0
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-LRsuj4'
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:297 (cxx_feature_check)"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_70405/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_70405.dir/build.make CMakeFiles/cmTC_70405.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_70405.dir/std_regex.cpp.o
+        /usr/bin/c++   -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_70405.dir/std_regex.cpp.o -c /home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/std_regex.cpp
+        Linking CXX executable cmTC_70405
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_70405.dir/link.txt --verbose=1
+        lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+        lto-wrapper: note: see the ‘-flto’ option documentation for more information
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  CMakeFiles/cmTC_70405.dir/std_regex.cpp.o -o cmTC_70405
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:298 (cxx_feature_check)"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_GNU_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5a293/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_5a293.dir/build.make CMakeFiles/cmTC_5a293.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_5a293.dir/gnu_posix_regex.cpp.o
+        /usr/bin/c++   -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_5a293.dir/gnu_posix_regex.cpp.o -c /home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/gnu_posix_regex.cpp
+        /home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/gnu_posix_regex.cpp:1:10: fatal error: gnuregex.h: No such file or directory
+            1 | #include <gnuregex.h>
+              |          ^~~~~~~~~~~~
+        compilation terminated.
+        make[1]: *** [CMakeFiles/cmTC_5a293.dir/build.make:81: CMakeFiles/cmTC_5a293.dir/gnu_posix_regex.cpp.o] Error 1
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        make: *** [Makefile:134: cmTC_5a293/fast] Error 2
+        
+      exitCode: 2
+    runResult:
+      variable: "RUN_HAVE_GNU_POSIX_REGEX"
+      cached: true
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:299 (cxx_feature_check)"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9229a/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_9229a.dir/build.make CMakeFiles/cmTC_9229a.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_9229a.dir/posix_regex.cpp.o
+        /usr/bin/c++   -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_9229a.dir/posix_regex.cpp.o -c /home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/posix_regex.cpp
+        Linking CXX executable cmTC_9229a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9229a.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  CMakeFiles/cmTC_9229a.dir/posix_regex.cpp.o -o cmTC_9229a
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:308 (cxx_feature_check)"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d97ad/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_d97ad.dir/build.make CMakeFiles/cmTC_d97ad.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_d97ad.dir/steady_clock.cpp.o
+        /usr/bin/c++   -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_d97ad.dir/steady_clock.cpp.o -c /home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/steady_clock.cpp
+        Linking CXX executable cmTC_d97ad
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d97ad.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  CMakeFiles/cmTC_d97ad.dir/steady_clock.cpp.o -o cmTC_d97ad
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:138 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:311 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-FlYvX1"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-FlYvX1"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-FlYvX1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_eb8f0/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_eb8f0.dir/build.make CMakeFiles/cmTC_eb8f0.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-FlYvX1'
+        Building CXX object CMakeFiles/cmTC_eb8f0.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_eb8f0.dir/src.cxx.o -c /home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-FlYvX1/src.cxx
+        Linking CXX executable cmTC_eb8f0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_eb8f0.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  CMakeFiles/cmTC_eb8f0.dir/src.cxx.o -o cmTC_eb8f0
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-FlYvX1'
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build/_deps/googlebenchmark-src/CMakeLists.txt:312 (cxx_feature_check)"
+    directories:
+      source: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+      binary: "/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/Modules;/home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_PTHREAD_AFFINITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8d786/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_8d786.dir/build.make CMakeFiles/cmTC_8d786.dir/build
+        make[1]: Entering directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_8d786.dir/pthread_affinity.cpp.o
+        /usr/bin/c++   -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_8d786.dir/pthread_affinity.cpp.o -c /home/chilsu/Documents/GameEngine/build/_deps/googlebenchmark-src/cmake/pthread_affinity.cpp
+        Linking CXX executable cmTC_8d786
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8d786.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  CMakeFiles/cmTC_8d786.dir/pthread_affinity.cpp.o -o cmTC_8d786
+        make[1]: Leaving directory '/home/chilsu/Documents/GameEngine/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_PTHREAD_AFFINITY"
+      cached: true
+      stdout: |
+      exitCode: 0
+...

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Werror -O3 -march=native -flto -pthread -Wl,--dependency-file=CMakeFiles/Renderer.dir/link.d CMakeFiles/Renderer.dir/main.cpp.o -o Renderer
